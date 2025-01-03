@@ -15,7 +15,8 @@ mywebserver.createContext(new MyContextClass("/mycontext/:id"))
 
 Contexts can be registered both before and after starting webserver.
 Example context file:
-`export default class MyContextClass extends WebContext {
+`
+export default class MyContextClass extends WebContext {
      constructor(url: string){
           super(url);
      }
