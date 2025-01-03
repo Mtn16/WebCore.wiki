@@ -24,6 +24,7 @@ Example context file:
                response.writeHead(HttpCode.OK);
                response.end()
           }
-}`
+}
+`
 
 `params` variable is only available with dynamic routing.
